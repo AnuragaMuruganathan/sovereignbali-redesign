@@ -1,0 +1,54 @@
+{
+  "site": "sovereignbali",
+  "industry": "hotel",
+  "style": {
+    "primary": "#11 Dark Luxury",
+    "supporting": [
+      "#42 Art Deco"
+    ],
+    "layout": [
+      "#62 Asymmetric Grid Design"
+    ],
+    "interaction": [
+      "#73 Morphing UI",
+      "#39 Parallax Layering"
+    ]
+  },
+  "fonts": [
+    "Unbounded",
+    "Libre Baskerville"
+  ],
+  "palette": [
+    "#106838",
+    "#BC9070",
+    "#0D0F0E",
+    "#EFEBE4"
+  ],
+  "hero": "split: ink text column left, crossfading photos inside a tall Art Deco arch window right, no text on the photo",
+  "sections": [
+    "split arch hero",
+    "centred statement with inline photo pills + five-service row",
+    "horizontal room card rail with hover photo swap",
+    "dining venue menu list driving one swapping photo",
+    "facilities expanding panels with text bars below photos on green",
+    "events editorial split with large photo + paired photos",
+    "destinations journey line of arch photos ordered by drive time",
+    "contact map split",
+    "compact ivory footer"
+  ],
+  "motifs": [
+    "crown M monogram outline from the logo, drawn in bronze strokes",
+    "thin bronze deco frame corners on photos"
+  ],
+  "components": [
+    "ArchHero",
+    "InlinePillStatement",
+    "RoomRail",
+    "VenueMenu",
+    "FacilityPanels",
+    "JourneyLine",
+    "ContactMap"
+  ],
+  "header": "non-sticky ivory, logo left, menu centre, Book now right",
+  "footer": "compact ivory: logo, menu, contact, socials, copyright"
+}

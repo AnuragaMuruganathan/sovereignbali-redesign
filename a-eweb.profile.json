@@ -1,0 +1,69 @@
+{
+  "site": "sovereignbali",
+  "originalUrl": "https://www.sovereignbali.com/",
+  "originalDomain": "sovereignbali.com",
+  "siteType": "single-page",
+  "industry": "hotel",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Unbounded (closest Google match to the raster logo wordmark)",
+    "allowed": [
+      "Unbounded",
+      "Libre Baskerville"
+    ],
+    "maxFamilies": 2
+  },
+  "colours": {
+    "brand": [
+      "#106838",
+      "#BC9070"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "non-sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#11 Dark Luxury",
+    "supporting": [
+      "#42 Art Deco"
+    ],
+    "layout": [
+      "#62 Asymmetric Grid Design"
+    ],
+    "interaction": [
+      "#73 Morphing UI",
+      "#39 Parallax Layering"
+    ]
+  },
+  "notes": [
+    "User: grid/element spacing max 5px; no play/pause buttons; no numbers on slideshows",
+    "User: all sections fit one screen; nav must land with no overlay/underlay",
+    "Content conflict on original: 'Tuban Ballroom' vs 'Antarshuka Ballroom'; fitness copy mentions 'Arunika Hotel'",
+    "Round 2 (user): only 2 fonts; no repeated section designs; smooth flow; new designs; no overlay/underlay (non-sticky header, no text over photos); site looked too full/clumsy"
+  ]
+}

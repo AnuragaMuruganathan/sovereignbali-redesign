@@ -1,0 +1,10 @@
+const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
+  await p.goto(process.argv[2], { waitUntil: 'networkidle' }); await p.waitForTimeout(800);
+  await p.keyboard.press('Tab'); await p.waitForTimeout(450);
+  const skip = await p.evaluate(() => { const r = document.activeElement.getBoundingClientRect(); return { text: document.activeElement.textContent, top: Math.round(r.top), fv: document.activeElement.matches(':focus-visible') }; });
+  await p.screenshot({ path: 'qa/look/focus-skip.png', clip: { x: 0, y: 0, width: 400, height: 90 } });
+  for (let k = 0; k < 2; k++) await p.keyboard.press('Tab'); await p.waitForTimeout(200);
+  const nav = await p.evaluate(() => { const a = document.activeElement, s = getComputedStyle(a); return { el: a.textContent.trim().slice(0, 20), fv: a.matches(':focus-visible'), style: s.outlineStyle, color: s.outlineColor }; });
+  await p.screenshot({ path: 'qa/look/focus-nav.png', clip: { x: 0, y: 0, width: 700, height: 80 } });
+  console.log(JSON.stringify({ skip, nav })); await b.close(); })();
