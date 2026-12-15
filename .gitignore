@@ -45,3 +45,6 @@ qa/
 # local reports, not part of the site
 audit/
 qa-live/
+
+.vercel
+.env*
